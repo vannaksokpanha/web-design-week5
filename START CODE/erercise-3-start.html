@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOX</title>
+    <style>
+        * {
+            border-radius: 0.5em;
+            gap: 1em;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            height: 100vh;
+        }
+        .header {
+            background-color: #1e90ff;
+            padding: 40px;
+            color: white;
+            height: 100px;
+            box-shadow: #0077ea;
+        }
+        .middle {
+            display: flex;
+            gap: 30px;
+            flex-grow: 3;
+        }
+        .main {
+
+            background-color: #3cb371;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px   ;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            align-items: center;
+            justify-items: center;
+            box-shadow: #2f8d59;
+        }
+
+        .item {
+            background-color: #2f8d59;
+            display: flex;
+            padding: 10px;
+            text-align: center;
+            align-items: center;
+            justify-content: center;
+            height: 150px;
+            width: 200px;
+            box-shadow: #226741;
+        }
+        .sidebar {
+            background-color: #ff6347;
+            padding: 20px;
+            color: white;
+            width: 800px;
+            box-shadow: #e02200;
+        }
+        .footer {
+            background-color: #4169e1;
+            padding: 40px;
+            color: white;
+            height: 100px;
+            box-shadow: #1d44b8;
+        }
+        .secmain {
+            display: flex;
+            width: 100%;
+            text-align: start;
+            padding: 30px;
+            justify-content: flex-start;
+        }
+   
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">Header</div>
+    <div class="middle">
+        <div class="main">
+            <div class="secmain">main</div>
+            <div class="item">ITEM</div>
+            <div class="item">ITEM</div>
+            <div class="item">ITEM</div>
+            <div class="item">ITEM</div>
+            <div class="item">ITEM</div>
+            <div class="item">ITEM</div>
+            <div class="item">ITEM</div>
+            <div class="item">ITEM</div>
+            <div class="item">ITEM</div>
+            <div class="item">ITEM</div>
+            <div class="item">ITEM</div>
+        </div>
+        <div class="sidebar">SIDEBAR</div>
+    </div>
+    <div class="footer">Footer</div>
+</div>
+</body>
+</html>
